@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "youtube-automation-studio"
+version = "0.1.0"
+description = "A safe, configurable AI workflow for turning course recordings into YouTube-ready content."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Rodrigo Paz" }]
+dependencies = [
+  "google-api-python-client>=2.149,<3",
+  "google-auth>=2.35,<3",
+  "google-genai>=1.0,<2",
+  "langgraph>=0.2,<2",
+  "langsmith>=0.1,<1",
+  "openai>=1.52,<3",
+  "pillow>=10.4,<13",
+  "python-dotenv>=1.0,<2",
+  "requests>=2.32,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3,<10",
+  "ruff>=0.7,<1",
+]
+
+[project.scripts]
+yta = "youtube_automation.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/youtube_automation"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+

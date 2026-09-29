@@ -1,0 +1,11 @@
+{
+  "course": "Practical SQL",
+  "sessions": [
+    {
+      "class_number": 1,
+      "calendar_event": "SQL fundamentals",
+      "drive_link": "https://drive.google.com/file/d/EXAMPLE_FILE_ID/view"
+    }
+  ]
+}
+
