@@ -1,10 +1,10 @@
 import { CalendarDays, Cable, Inbox, LayoutDashboard, Settings2, UsersRound, Workflow } from "lucide-react";
 import { NavLink, Outlet, useLocation } from "react-router-dom";
-import { assets } from "../data/mock";
+import { assets, recordings } from "../data/mock";
 
 const studioItems = [
   { to: "/", label: "Inicio", icon: LayoutDashboard, end: true },
-  { to: "/recibidos", label: "Recibidos", icon: Inbox, badge: "5" },
+  { to: "/recibidos", label: "Recibidos", icon: Inbox, badge: String(recordings.length) },
   { to: "/flujos", label: "Flujos", icon: Workflow },
   { to: "/equipo", label: "Equipo y cursos", icon: UsersRound },
   { to: "/calendario", label: "Calendario", icon: CalendarDays },

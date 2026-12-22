@@ -17,7 +17,7 @@ export function DashboardPage() {
           <div className="automation-line"><i aria-hidden="true" />Automatizacion activa · Diplomado SQL 2025</div>
         </article>
         <div className="metric-stack">
-          <Link className="metric-card" to="/recibidos"><span><Inbox size={15} />Recibidos nuevos</span><b>05</b><small>Abrir bandeja <ArrowRight size={12} /></small></Link>
+          <Link className="metric-card" to="/recibidos"><span><Inbox size={15} />Recibidos nuevos</span><b>{recordings.length}</b><small>Abrir bandeja <ArrowRight size={12} /></small></Link>
           <Link className="metric-card" to="/flujos"><span><Workflow size={15} />Flujos en curso</span><b>03</b><small>Ver produccion <ArrowRight size={12} /></small></Link>
         </div>
       </section>

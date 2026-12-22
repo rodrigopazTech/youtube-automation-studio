@@ -78,3 +78,9 @@ portable configuration, test coverage and a clean boundary between the workflow 
 
 MIT
 
+
+## Interactive portfolio demo
+
+[Open the browser demo](https://rodrigo-paz-proyectos.contactorodrigopaz.chatgpt.site/studio/). No login is needed. Open **Recibidos**, select the example recording, choose **Preparar envío**, select the sample instructor image and start the simulated flow. It uses fictional fixtures and does not access Drive or publish to YouTube.
+
+Use hash-based routes so the demo can run on static hosting.
