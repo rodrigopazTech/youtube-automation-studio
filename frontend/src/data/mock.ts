@@ -1,6 +1,6 @@
 import type { Connection, Course, Instructor, PipelineRun, Recording } from "../domain/types";
 
-const poster = "/favicon.svg";
+const poster = import.meta.env.BASE_URL + "favicon.svg";
 export const assets = {
   alternatePhoto: poster,
   flutterThumb: poster,
