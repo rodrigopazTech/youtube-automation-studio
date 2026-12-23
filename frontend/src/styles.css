@@ -86,13 +86,13 @@
     overflow-wrap: anywhere;
   }
   .workflow-card {
-    grid-template-columns: 64px minmax(0, 1fr) 20px;
+    grid-template-columns: 64px minmax(0, 1fr) 44px;
     gap: 8px;
     padding: 10px;
   }
   .workflow-card > img, .workflow-placeholder { width: 64px; }
   .workflow-card .workflow-state { grid-column: 2; }
-  .workflow-card > svg:last-child { grid-column: 3; grid-row: 1; }
+  .workflow-card > .icon-button { grid-column: 3; grid-row: 1; }
   .playlist-progress article { grid-template-columns: 44px minmax(0,1fr); padding: 10px; }
   .playlist-progress img { width: 44px; }
   .playlist-progress .episode-track { grid-column: 1 / -1; }
